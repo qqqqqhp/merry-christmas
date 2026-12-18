@@ -1,0 +1,14 @@
+.git
+.gitignore
+.vscode
+.vite-hooks
+.DS_Store
+node_modules
+dist
+*.log
+*.tar
+*.tar.gz
+AGENTS.md
+Dockerfile
+.dockerignore
+nginx.conf
