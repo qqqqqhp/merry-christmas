@@ -3,19 +3,19 @@ import { useHead, useSeoMeta } from "@unhead/react";
 import { THEME } from "@/config/themes.ts";
 import { useSceneStore } from "@/store/use-scene-store.ts";
 
-const DEFAULT_DESCRIPTION = "写给 H.P. 的";
+const DEFAULT_DESCRIPTION = "写给 W.WF. 的";
 
 export function SeoHead() {
   const config = useSceneStore((s) => s.config);
 
   const pageTitle = config.title
-    ? `${config.title} · H.P. 要天天开心`
+    ? `${config.title} · W.WF. 要天天开心`
     : config.recipient
       ? `致 ${config.recipient} · 天天开心`
-      : "H.P. 要天天开心";
+      : "W.WF. 要天天开心";
 
   const pageDescription = config.subtitle
-    ? `${config.subtitle} — 写给 H.P. 的`
+    ? `${config.subtitle} — 写给 W.WF. 的`
     : DEFAULT_DESCRIPTION;
 
   const canonicalHref =
@@ -34,18 +34,18 @@ export function SeoHead() {
     ogTitle: pageTitle,
     ogDescription: pageDescription,
     ogType: "website",
-    ogSiteName: "H.P. 要天天开心",
+    ogSiteName: "W.WF. 要天天开心",
     ogLocale: "zh_CN",
     ogUrl: canonicalHref,
     ogImage: ogImageUrl,
     ogImageWidth: 1200,
     ogImageHeight: 630,
-    ogImageAlt: "H.P. 要天天开心",
+    ogImageAlt: "W.WF. 要天天开心",
     twitterCard: "summary_large_image",
     twitterTitle: pageTitle,
     twitterDescription: pageDescription,
     twitterImage: ogImageUrl,
-    twitterImageAlt: "H.P. 要天天开心",
+    twitterImageAlt: "W.WF. 要天天开心",
   });
 
   useHead({
@@ -55,7 +55,7 @@ export function SeoHead() {
     meta: [
       {
         name: "keywords",
-        content: "H.P., H.P. 要天天开心",
+        content: "W.WF., W.WF. 要天天开心",
       },
     ],
     link: [
@@ -70,7 +70,7 @@ export function SeoHead() {
         innerHTML: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebApplication",
-          name: "H.P. 要天天开心",
+          name: "W.WF. 要天天开心",
           description: pageDescription,
           applicationCategory: "EntertainmentApplication",
           operatingSystem: "Any",

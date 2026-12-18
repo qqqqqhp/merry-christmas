@@ -1,7 +1,7 @@
 import type { ThemePalette } from "@/types/scene.ts";
 
 /**
- * Single signature winter-night observatory palette crafted for H.P.
+ * Single signature winter-night observatory palette crafted for W.WF.
  */
 export const THEME: ThemePalette = {
   bgTop: "#02050b",

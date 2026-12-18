@@ -170,12 +170,12 @@ export function MainHUD() {
         >
           <img
             src="/logo.svg"
-            alt="H.P. 徽标"
+            alt="W.WF. 徽标"
             width={28}
             height={28}
             className="h-7 w-7 rounded-full ring-1 ring-[#ffd586]/30"
           />
-          <span className="font-mono-code text-xs tracking-[0.14em] text-[#f4f8ff]/95">H.P.</span>
+          <span className="font-mono-code text-xs tracking-[0.14em] text-[#f4f8ff]/95">W.WF.</span>
         </div>
       )}
 

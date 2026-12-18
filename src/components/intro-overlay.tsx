@@ -62,7 +62,7 @@ export function IntroOverlay() {
             <div className="rounded-full border border-[#ffd586]/25 p-1 shadow-[0_0_24px_rgba(84,216,255,0.16)]">
               <img
                 src="/logo.svg"
-                alt="H.P. 专属徽标"
+                alt="W.WF. 专属徽标"
                 width={72}
                 height={72}
                 fetchPriority="high"
@@ -75,14 +75,14 @@ export function IntroOverlay() {
             data-intro-item=""
             className="font-mono-code mb-2 text-[10px] tracking-[0.34em] text-[#ffd586]/75 uppercase"
           >
-            FOR H.P.
+            FOR W.WF.
           </span>
 
           <h1
             data-intro-item=""
             className="font-script text-4xl leading-snug font-normal tracking-[0.03em] text-[#f7faff] drop-shadow-[0_2px_20px_rgba(255,213,134,0.26)] sm:text-5xl"
           >
-            Merry Christmas H.P.
+            Merry Christmas W.WF.
           </h1>
 
           <p

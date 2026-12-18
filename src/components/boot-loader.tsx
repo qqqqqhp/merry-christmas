@@ -76,7 +76,7 @@ export function BootLoader() {
 
           <img
             src="/logo.svg"
-            alt="H.P. 徽标"
+            alt="W.WF. 徽标"
             width={52}
             height={52}
             fetchPriority="high"
@@ -85,7 +85,7 @@ export function BootLoader() {
         </div>
 
         <span className="font-mono-code text-[10px] tracking-[0.34em] text-[#ffd586]/80 uppercase">
-          INITIALIZING · H.P.
+          INITIALIZING · W.WF.
         </span>
 
         <p className="font-ui mt-3 min-h-[20px] text-xs tracking-[0.12em] text-[#dce8f8]">
